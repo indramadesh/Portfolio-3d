@@ -1,0 +1,492 @@
+{
+  "profile": {
+    "name": "Indra Madesh Miryala",
+    "role": "Developer",
+    "headline": "AI-Focused Software Developer",
+    "location": "Andhra Pradesh, India",
+    "email": "miryalaindramadesh@gmail.com",
+    "phone": "+91 7989233927",
+    "photo": "assets/photo.jpg",
+    "resumePdf": "assets/resume.pdf",
+    "about": [
+      "I'm Indra Madesh Miryala, a Computer Science and Engineering student specialising in AI and Data Science at Siddhartha Institute of Science and Technology, Puttur (graduating 2027). I build practical AI applications, full-stack web systems and backend services."
+    ],
+    "lookingFor": "Open to Software Engineering, AI/ML Engineering, Python, Full-Stack and Backend Development internships."
+  },
+  "social": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/indra-madesh-miryala-190257259/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/indramadesh",
+      "icon": "github"
+    }
+  ],
+  "projects": [
+    {
+      "title": "CyberShield 360",
+      "object": "shield",
+      "category": "Security",
+      "tagline": "Checks suspicious links, messages, emails and QR codes, and shows the evidence behind every verdict.",
+      "featured": true,
+      "year": "2026",
+      "status": "",
+      "description": [
+        "A defensive cybersecurity-awareness and threat-analysis platform. It checks suspicious URLs, messages, emails, images, QR codes and websites, and explains what happened, why it matters and what to do next, with risk and confidence reported separately and always backed by evidence.",
+        "It now reaches beyond the web app: a Chrome extension that checks pages as you browse and warns about risky sites, an Android companion app that can scan shared links and notifications, and optional Gmail and Outlook inbox scanning through OAuth. Detection is rule- and heuristic-based. The backend uses JWT authentication with role-based access, SSRF-guarded fetching, PII redaction and an automated pytest suite, and is deployed on Render with a PostgreSQL database."
+      ],
+      "resumeSummary": "Built a threat-analysis platform that checks URLs, messages, emails, images, QR codes and websites, plus a Chrome extension, an Android companion app and Gmail/Outlook inbox scanning. Rule-based detection with evidence-backed risk scores; FastAPI backend with JWT auth, SSRF protection and a pytest suite, deployed on Render.",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "SQLAlchemy",
+        "PostgreSQL",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Chrome Extension",
+        "Kotlin (Android)",
+        "OAuth"
+      ],
+      "image": "assets/projects/cybershield-360/dashboard.jpg",
+      "imageAlt": "CyberShield 360 dashboard with quick scan, recent scans and weekly stats",
+      "screenshots": [
+        {
+          "src": "assets/projects/cybershield-360/landing.jpg",
+          "caption": "Landing page"
+        },
+        {
+          "src": "assets/projects/cybershield-360/scan-result.jpg",
+          "caption": "Scan result: a link flagged as an impersonation attempt, with evidence"
+        },
+        {
+          "src": "assets/projects/cybershield-360/browser-protection.jpg",
+          "caption": "Browser Protection: the Chrome extension"
+        },
+        {
+          "src": "assets/projects/cybershield-360/extension-warning.jpg",
+          "caption": "Extension warning page for a high-risk site"
+        }
+      ],
+      "github": "https://github.com/indramadesh/CyberShield360",
+      "demo": "https://cybershield360-ae6b.onrender.com",
+      "links": []
+    },
+    {
+      "title": "Restaurant OS",
+      "object": "qr",
+      "category": "Hospitality",
+      "tagline": "One PC runs a whole restaurant over Wi-Fi: QR ordering, kitchen display and billing, even with the internet down.",
+      "featured": true,
+      "year": "2026",
+      "status": "Private source",
+      "description": [
+        "A local-first operating system for restaurants. One PC at the counter becomes the server, and every role gets its own screen on any phone, tablet or computer on the restaurant Wi-Fi. Guests order from their table by scanning a QR code; orders go straight to the kitchen display, and the counter handles billing, takeaway and delivery. It keeps working when the internet is down.",
+        "It covers GST invoices, menu and recipe-based inventory, staff duty, payroll, accounts, reports and customer feedback, with UPI payment detection from bank SMS and optional Razorpay. It is written in plain Node.js with no npm dependencies, using the built-in SQLite module and Server-Sent Events for live updates, and is secured with hashed passwords, server-side role checks, an audit log, automatic backups and signed installers and licences. It ships as a branded Windows installer for each restaurant."
+      ],
+      "resumeSummary": "Built a local-first restaurant system: QR table ordering, kitchen display, billing with GST invoices, takeaway, inventory, staff and payroll, running from one PC over Wi-Fi with no internet needed. Plain Node.js with built-in SQLite and live updates; packaged as a signed Windows installer.",
+      "tags": [
+        "Node.js",
+        "JavaScript",
+        "SQLite",
+        "Server-Sent Events",
+        "PWA",
+        "HTML",
+        "CSS",
+        "PowerShell"
+      ],
+      "image": "assets/projects/restaurant-os/dashboard.jpg",
+      "imageAlt": "Restaurant OS owner dashboard with orders, top-selling items and order types",
+      "screenshots": [
+        {
+          "src": "assets/projects/restaurant-os/tables-orders.jpg",
+          "caption": "Tables & Orders: live floor view"
+        },
+        {
+          "src": "assets/projects/restaurant-os/kitchen-display.jpg",
+          "caption": "Kitchen Display"
+        },
+        {
+          "src": "assets/projects/restaurant-os/guest-qr-ordering.jpg",
+          "caption": "Guest ordering on a phone after scanning the table QR"
+        },
+        {
+          "src": "assets/projects/restaurant-os/billing.jpg",
+          "caption": "Billing"
+        },
+        {
+          "src": "assets/projects/restaurant-os/takeaway.jpg",
+          "caption": "Takeaway & Delivery"
+        },
+        {
+          "src": "assets/projects/restaurant-os/menu.jpg",
+          "caption": "Menu Management"
+        }
+      ],
+      "github": "",
+      "demo": "",
+      "links": [],
+      "videos": [
+        {
+          "src": "assets/projects/restaurant-os/demo.webm",
+          "poster": "assets/projects/restaurant-os/demo-poster.jpg",
+          "label": "Watch demo (3:42)",
+          "caption": "Full walkthrough: owner, kitchen, counter and a guest ordering from their phone"
+        }
+      ]
+    },
+    {
+      "title": "Smart College Management System",
+      "object": "idcard",
+      "category": "Education",
+      "tagline": "A whole college online: 20 modules, 18 roles, and attendance that needs a rotating QR code plus a face check.",
+      "featured": true,
+      "year": "2026",
+      "status": "",
+      "description": [
+        "A modular platform that runs a whole college online: attendance, academics, timetables, learning, exams, fees, library, admissions, certificates, events, leave and staff, with 18 roles and permissions that can be edited per role and per person. It began as my smart-classroom attendance prototype and grew into the full system.",
+        "Attendance is tamper-resistant: students scan a signed QR code that rotates every 15 seconds, then pass a face check that the server verifies before anything is recorded. It also includes automatic timetable generation, a campus wallet with a vendor point of sale, digital ID cards, online admissions, certificates with a public verification page, and a phone layout with bottom navigation. Built with React, Express and PostgreSQL, with backend tests for each module."
+      ],
+      "resumeSummary": "Built a college management system with 20 modules and 18 roles: QR + face-verified attendance (rotating signed QR codes, server-side face matching), automatic timetables, exams, fees, library, campus wallet, admissions and certificates. React, Express and PostgreSQL with backend tests.",
+      "tags": [
+        "React",
+        "Vite",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Socket.IO",
+        "face-api.js",
+        "Zod",
+        "JWT"
+      ],
+      "image": "assets/projects/smart-college/parent-dashboard.jpg",
+      "imageAlt": "Smart College parent view: a student's attendance, subject-wise progress, classes and assignments",
+      "videos": [
+        {
+          "src": "assets/projects/smart-college/desktop-tour.webm",
+          "poster": "assets/projects/smart-college/tour-poster.jpg",
+          "label": "Watch tour (3:16)",
+          "caption": "Desktop tour: every role from super admin to student"
+        },
+        {
+          "src": "assets/projects/smart-college/phone-tour.webm",
+          "poster": "assets/projects/smart-college/phone-tour-poster.jpg",
+          "label": "Phone tour (0:29)",
+          "caption": "Phone tour: the student app on a phone"
+        }
+      ],
+      "screenshots": [
+        {
+          "src": "assets/projects/smart-college/attendance.jpg",
+          "caption": "Faculty attendance sessions"
+        },
+        {
+          "src": "assets/projects/smart-college/timetable.jpg",
+          "caption": "Automatically generated timetable"
+        },
+        {
+          "src": "assets/projects/smart-college/exam-marks.jpg",
+          "caption": "Examinations: marks entry"
+        },
+        {
+          "src": "assets/projects/smart-college/fees.jpg",
+          "caption": "Fees: invoices and receipts"
+        },
+        {
+          "src": "assets/projects/smart-college/id-card.jpg",
+          "caption": "Digital student ID card"
+        },
+        {
+          "src": "assets/projects/smart-college/library.jpg",
+          "caption": "Library catalogue"
+        },
+        {
+          "src": "assets/projects/smart-college/phone-app.jpg",
+          "caption": "Student app on a phone: dashboard, attendance and campus wallet"
+        }
+      ],
+      "github": "https://github.com/indramadesh/smart-college-automation",
+      "demo": "",
+      "links": []
+    },
+    {
+      "title": "Studio Platform",
+      "object": "camera",
+      "category": "Creative",
+      "tagline": "Website, bookings, client galleries, presets store and admin for a photography studio, in English and Telugu.",
+      "featured": true,
+      "year": "2026",
+      "status": "Private source",
+      "description": [
+        "An all-in-one platform for a photography and videography studio, built for Lili Photography. It combines a public website in English and Telugu, a booking and enquiry pipeline, a client portal where couples pick album photos from watermarked previews and download their galleries, an online store for editing presets, and an admin console for projects, calendar, crew tasks, messages, invoices and expenses.",
+        "It is a Next.js modular monolith on PostgreSQL with Prisma. Security includes Argon2 passwords, an emailed second factor for staff, authenticator codes for developers, role-based permissions and an append-only audit log; uploads are turned into watermarked previews with photo metadata removed. Prices are in rupees with GST, and the business rules are covered by unit tests and an end-to-end booking test."
+      ],
+      "resumeSummary": "Built a studio platform for a photography business: bilingual website, booking pipeline, client portal with album selection and gallery delivery, presets store, and admin and developer consoles. Next.js, Prisma and PostgreSQL with role-based access, 2FA and an audit log.",
+      "tags": [
+        "TypeScript",
+        "Next.js",
+        "React",
+        "PostgreSQL",
+        "Prisma",
+        "Tailwind CSS",
+        "Zod",
+        "Vitest"
+      ],
+      "image": "assets/projects/studio-platform/home.jpg",
+      "imageAlt": "Lili Photography website home page: Stories told in light, made to last generations",
+      "screenshots": [
+        {
+          "src": "assets/projects/studio-platform/home-telugu.jpg",
+          "caption": "The same site in Telugu"
+        },
+        {
+          "src": "assets/projects/studio-platform/packages.jpg",
+          "caption": "Packages"
+        },
+        {
+          "src": "assets/projects/studio-platform/client-gallery.jpg",
+          "caption": "Client portal: choosing album photos from watermarked previews"
+        },
+        {
+          "src": "assets/projects/studio-platform/presets-store.jpg",
+          "caption": "Presets store"
+        },
+        {
+          "src": "assets/projects/studio-platform/admin-calendar.jpg",
+          "caption": "Studio admin: shoot calendar"
+        },
+        {
+          "src": "assets/projects/studio-platform/admin-tasks.jpg",
+          "caption": "Studio admin: crew tasks"
+        },
+        {
+          "src": "assets/projects/studio-platform/admin-products.jpg",
+          "caption": "Studio admin: store products"
+        },
+        {
+          "src": "assets/projects/studio-platform/developer-health.jpg",
+          "caption": "Developer console: system health"
+        }
+      ],
+      "github": "",
+      "demo": "",
+      "links": []
+    },
+    {
+      "title": "Smart Timetable Generator",
+      "object": "grid",
+      "category": "Scheduling",
+      "tagline": "Generates clash-free weekly timetables for every class, with labs, breaks and faculty limits handled.",
+      "featured": true,
+      "year": "2026",
+      "status": "",
+      "description": [
+        "A web admin panel for colleges that generates clash-free weekly timetables for every class. Admins enter classes, faculty, subjects and assignments; the scheduler places multi-period labs first, then theory subjects, preventing faculty clashes across classes and respecting each faculty member's daily limit.",
+        "It also produces per-faculty timetables, a conflict and load report, an analytics chart and an Excel export, and is containerised with Docker and Gunicorn."
+      ],
+      "resumeSummary": "Built a college admin panel that generates clash-free weekly timetables, placing multi-period labs first and preventing faculty clashes across classes. Includes faculty views, a conflict report and Excel export; containerised with Docker and Gunicorn.",
+      "tags": [
+        "Python",
+        "Flask",
+        "PostgreSQL",
+        "SQLite",
+        "openpyxl",
+        "Chart.js"
+      ],
+      "image": "assets/projects/timetable-generator.jpg",
+      "imageAlt": "A generated weekly timetable for class CSE-A, with a break after period 3 and a three-period lab block",
+      "screenshots": [],
+      "github": "https://github.com/indramadesh/Timetable_Aplus",
+      "demo": "",
+      "links": []
+    }
+  ],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "SQL",
+        "Kotlin",
+        "R"
+      ],
+      "usedIn": [
+        "CyberShield 360",
+        "Restaurant OS",
+        "Smart College Management System",
+        "Studio Platform",
+        "Smart Timetable Generator",
+        "SKILLRAACE internship"
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        "FastAPI",
+        "Flask",
+        "Node.js",
+        "Express",
+        "Next.js",
+        "REST APIs",
+        "Server-Sent Events",
+        "Socket.IO",
+        "JWT authentication",
+        "OAuth",
+        "Two-factor auth (TOTP)",
+        "Role-based access control"
+      ],
+      "usedIn": [
+        "CyberShield 360",
+        "Restaurant OS",
+        "Smart College Management System",
+        "Studio Platform",
+        "Smart Timetable Generator"
+      ]
+    },
+    {
+      "group": "Frontend & Apps",
+      "items": [
+        "React",
+        "Next.js",
+        "Vite",
+        "Tailwind CSS",
+        "HTML",
+        "CSS",
+        "Progressive Web Apps",
+        "Chrome extensions",
+        "Android (Kotlin)"
+      ],
+      "usedIn": [
+        "CyberShield 360",
+        "Restaurant OS",
+        "Smart College Management System",
+        "Studio Platform"
+      ]
+    },
+    {
+      "group": "Databases",
+      "items": [
+        "PostgreSQL",
+        "Prisma",
+        "SQLite",
+        "SQLAlchemy",
+        "Alembic"
+      ],
+      "usedIn": [
+        "CyberShield 360",
+        "Restaurant OS",
+        "Smart College Management System",
+        "Studio Platform",
+        "Smart Timetable Generator"
+      ]
+    },
+    {
+      "group": "AI, Data & Computer Vision",
+      "items": [
+        "OpenCV",
+        "Pandas",
+        "NumPy",
+        "Random Forest (R)",
+        "face-api.js",
+        "Tableau",
+        "Excel",
+        "Google Sheets"
+      ],
+      "usedIn": [
+        "CyberShield 360",
+        "Smart College Management System",
+        "SKILLRAACE internship"
+      ]
+    },
+    {
+      "group": "Security",
+      "items": [
+        "Password hashing",
+        "SSRF protection",
+        "PII redaction",
+        "Rate limiting",
+        "Audit logging",
+        "Signed installers & licences"
+      ],
+      "usedIn": [
+        "CyberShield 360",
+        "Restaurant OS",
+        "Smart College Management System",
+        "Studio Platform"
+      ]
+    },
+    {
+      "group": "Testing & DevOps",
+      "items": [
+        "pytest",
+        "Vitest",
+        "Docker",
+        "Gunicorn",
+        "Render",
+        "Git",
+        "GitHub Actions",
+        "GitHub Pages"
+      ],
+      "usedIn": [
+        "CyberShield 360",
+        "Smart College Management System",
+        "Studio Platform",
+        "Smart Timetable Generator"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "period": "Expected 2027",
+      "institution": "Siddhartha Institute of Science and Technology",
+      "degree": "B.Tech in Computer Science and Engineering (AI & Data Science)",
+      "location": "Puttur, Andhra Pradesh",
+      "details": "CGPA: 8.1"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Machine Learning with AI Intern",
+      "issuer": "SKILLRAACE",
+      "date": "May - Jun 2026",
+      "url": "",
+      "description": "Two-month internship. Built a student-performance prediction prototype (Pass/Fail classification with a Random Forest in R). Certificate ID: SR26J07."
+    },
+    {
+      "title": "Google Data Analytics",
+      "issuer": "Coursera",
+      "date": "",
+      "url": "",
+      "description": ""
+    },
+    {
+      "title": "Full Stack Development",
+      "issuer": "SmartBridge",
+      "date": "",
+      "url": "",
+      "description": ""
+    }
+  ],
+  "links": [
+    {
+      "label": "CyberShield 360 live demo",
+      "url": "https://cybershield360-ae6b.onrender.com"
+    },
+    {
+      "label": "CyberShield 360 source",
+      "url": "https://github.com/indramadesh/CyberShield360"
+    },
+    {
+      "label": "Smart Timetable Generator source",
+      "url": "https://github.com/indramadesh/Timetable_Aplus"
+    }
+  ],
+  "contact": {
+    "intro": "Looking forward to hearing from you"
+  }
+}
